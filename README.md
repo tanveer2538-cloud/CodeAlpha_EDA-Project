@@ -1,7 +1,7 @@
 # CodeAlpha EDA Project - Medicine Sales Analysis
 
 Project by: Tanweer Alam
-Internship ID: CA/DF/1/552412
+Internship ID: CA/DF1/582412
 
 Is Project me Dubai, Abu Dhabi, Sharjah ke Medicine Sales ka Analysis kiya hai.
 
